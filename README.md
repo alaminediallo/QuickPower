@@ -1,8 +1,13 @@
-# QuickPower
+<p align="center">
+  <img src="assets/icon.svg" width="84" height="84" alt="QuickPower logo" />
+</p>
 
-*[Version française ci-dessous](#français)*
+<h1 align="center">QuickPower</h1>
 
-Native Android app (Kotlin + Jetpack Compose) that opens the system's native power menu without using the physical power button.
+<p align="center">
+  Native Android app (Kotlin + Jetpack Compose) that opens the system's native power menu without using the physical power button.<br />
+  <em><a href="#français">Version française ci-dessous</a></em>
+</p>
 
 ## Why
 
