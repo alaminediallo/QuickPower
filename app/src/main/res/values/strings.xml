@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">QuickPower</string>
+    <string name="service_description">Ouvre le menu d\'alimentation à votre demande, sans lire le contenu de l\'écran.</string>
+    <string name="setup_description">Activez QuickPower pour ouvrir le menu d\'alimentation sans appuyer sur le bouton physique.</string>
+    <string name="enable_accessibility">Activer l\'accessibilité</string>
+    <string name="app_info">Infos de l\'application</string>
+    <string name="setup_hint">Si bloqué : &#x22EE; &#x2192; Autoriser les paramètres restreints</string>
+    <string name="service_active">Service actif</string>
+    <string name="open_power_dialog">Ouvrir le menu Power</string>
+    <string name="power_unavailable">Impossible d\'ouvrir le menu d\'alimentation.</string>
+</resources>
