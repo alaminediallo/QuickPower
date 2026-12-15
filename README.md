@@ -47,9 +47,17 @@ adb install -r app/build/outputs/apk/release/app-release.apk
 ## First-Time Setup
 
 1. Open **QuickPower** and tap **Activer l'accessibilité**.
-2. Enable **QuickPower** in *Accessibility → Downloaded / Installed apps*.
-   - On Android 13+, if the toggle is blocked (*Restricted setting*), open **App info** → `⋮` → **Allow restricted settings**, then enable the service.
+2. Enable **QuickPower** in **Accessibility → Downloaded / Installed apps**.
 3. Once enabled, tapping the app icon, the 1×1 widget, or the Quick Settings tile opens the native power menu directly.
+
+## Troubleshooting
+
+- **"Restricted setting" / "App was denied access" (Android 13+)**: if the Accessibility toggle is blocked, tap **QuickPower** once in Accessibility, then open **App info** → `⋮` (top right) → **Allow restricted settings**, and enable Accessibility again. On Samsung One UI, if `⋮` does not appear, check that **Auto Blocker** is off in *Security and privacy*.
+- **Service stops working in the background**: some skins (such as Infinix XOS) aggressively stop background services. Set **QuickPower** battery usage to **Unrestricted / Not optimized** in App info.
+
+## License
+
+Licensed under the [MIT License](LICENSE).
 
 ---
 
@@ -100,6 +108,14 @@ adb install -r app/build/outputs/apk/release/app-release.apk
 ### Première configuration sur le téléphone
 
 1. Ouvrir **QuickPower** et appuyer sur **Activer l'accessibilité**.
-2. Activer **QuickPower** dans *Accessibilité → Applications téléchargées / installées*.
-   - Sur Android 13+, si le bouton est bloqué (*Paramètre restreint*), ouvrir **Infos de l'application** → `⋮` → **Autoriser les paramètres restreints**, puis revenir activer le service.
+2. Activer **QuickPower** dans **Accessibilité → Applications téléchargées / installées**.
 3. Une fois activé, chaque clic sur l'icône, le widget 1×1 ou la tuile rapide ouvre directement le menu d'alimentation natif.
+
+### Problèmes courants
+
+- **« Paramètre restreint » / « App was denied access » (Android 13+)** : si l'activation est bloquée, appuyer une première fois sur **QuickPower** dans *Accessibilité*, puis aller dans **Infos de l'application** → `⋮` (en haut à droite) → **Autoriser les paramètres restreints**, et retourner activer le service. Sur Samsung One UI, si `⋮` n'apparaît pas, vérifier que le **Bloqueur automatique** est désactivé dans *Sécurité et confidentialité*.
+- **Le service se coupe en arrière-plan** : certaines surcouches (comme Infinix XOS) arrêtent les services en arrière-plan. Régler l'utilisation de la batterie de **QuickPower** sur **Non optimisée / Sans restriction** dans les infos de l'application.
+
+### Licence
+
+Distribué sous [licence MIT](LICENSE).
